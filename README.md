@@ -81,5 +81,5 @@ The model was evaluated using a 5-fold cross-validation strategy, demonstrating 
 
 ---
 
-**Developers:** [Gaurab Kushwaha](https://github.com/GaurabSingh012) | [Lochan Paudel](https://github.com/nahcol10) |  [Anjal Poudel](https://github.com/greninja517)  |
+**Developers:** [Gaurab Kushwaha](https://github.com/GaurabSingh012) | [Anjal Poudel](https://github.com/greninja517)  |
 *B.Tech in Artificial Intelligence & Machine Learning | SIT, Pune*
